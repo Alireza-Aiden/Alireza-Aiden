@@ -6,7 +6,6 @@ Building detection, hardening and incident-response tooling — and writing abou
 
 ## 🔭 What I work on
 - **`blue-team-defense`** — practitioner-oriented defensive security manual, every page mapped to **MITRE ATT&CK** and **MITRE D3FEND**
-- **`hiddify-panel-patched` / `hiddify-manager-patched`** — anti-censorship infrastructure: ECH wiring, uTLS rotation
 - **`Active-Directory-Hardening-Script`** — PowerShell hardening baseline for Active Directory
 - **`portfolio`** — this site, [aidenweb.ir](https://aidenweb.ir) · React + TypeScript + Vite, FA/EN i18n
 
